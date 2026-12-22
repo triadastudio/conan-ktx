@@ -57,9 +57,9 @@ class KtxConan(ConanFile):
         cmake_layout(self, src_folder="src")
 
     def requirements(self):
-        self.requires("zstd/[^1.5]")
+        self.requires("zstd/[~1.5]")
         if self.options.tools:
-            self.requires("fmt/[>=12]")
+            self.requires("fmt/[~12.1]")
 
     def validate_build(self):
         if self.options.tools:
